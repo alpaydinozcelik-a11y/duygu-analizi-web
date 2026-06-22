@@ -1,0 +1,14 @@
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+checkpoints/
+checkpoint-500/
+checkpoint-1000/
+checkpoint-1500/
+checkpoint-1563/
+
+notebooks/alp_film_modeli/
+notebooks/film_modeli_sonuclar/
+__pycache__/

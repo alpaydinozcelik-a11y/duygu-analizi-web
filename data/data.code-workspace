@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../models"
+		},
+		{
+			"path": "../notebooks"
+		},
+		{
+			"path": "../src"
+		}
+	]
+}
